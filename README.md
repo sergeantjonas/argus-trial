@@ -1,6 +1,8 @@
 # argus-trial
 
-Tries out what is new on the second server.
+Tries out what is new on the second server. It has a database and a secret, and goes
+away once the plan for pulse no longer needs it. `GET /api/secret` shows the start of
+the secret's hash, so a test can tell which value a version got.
 
 For own use, without support. It has no licence.
 

@@ -3,5 +3,6 @@
   "name": "argus-trial", // a-z, 0-9 and dashes; folder, image and container
   "address": "trial.vyoh.gg",
   "database": "postgres-18",
+  "secrets": { "TRIAL_SECRET": "example" },
   "audience": "users" // "users", or "me" for a personal tool
 }

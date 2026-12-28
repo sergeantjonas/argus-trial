@@ -6,6 +6,7 @@ import pkg from '../../package.json' with { type: 'json' };
 import * as schema from './db/schema.ts';
 import { hello } from './hello.ts';
 import { notes } from './notes.ts';
+import { secret } from './secret.ts';
 
 // zod/mini has no texts of its own: without these, a refused request only
 // hears "Invalid input".
@@ -20,5 +21,6 @@ export function buildApp(options: AppOptions = {}): Server {
   const db = openDatabase(app, schema);
   app.register(hello, { prefix: '/api' });
   app.register(notes(db), { prefix: '/api' });
+  app.register(secret, { prefix: '/api' });
   return app;
 }
